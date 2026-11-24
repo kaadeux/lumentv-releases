@@ -1,7 +1,7 @@
 {
-    "versionCode":  116,
-    "versionName":  "2.6.49-dev",
+    "versionCode":  117,
+    "versionName":  "2.6.50-dev",
     "apk":  "https://raw.githubusercontent.com/kaadeux/lumentv-releases/dev/LumenTV.apk",
-    "sha256":  "ee1851b0662f067cd960a4a9d0826f6af8df43a3af2d0bc6964c8db75fa8aa8c",
-    "notes":  "Films et séries s\u0027ouvrent en version française ; bouton Version pour les séries ; Ajoutés récemment montre chaque titre une fois, en français quand il existe."
+    "sha256":  "190d9bbc4d6ba0d884d66fca284960904d408ffcf2ec0756b1df9d0c075c7f26",
+    "notes":  "Sports : les chaînes Ligue 1+ de la liste sont retrouvées pour lancer le match."
 }
