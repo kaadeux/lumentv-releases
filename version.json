@@ -1,7 +1,7 @@
 {
-    "versionCode":  117,
-    "versionName":  "2.6.50",
+    "versionCode":  118,
+    "versionName":  "2.6.51",
     "apk":  "https://raw.githubusercontent.com/kaadeux/lumentv-releases/main/LumenTV.apk",
-    "sha256":  "925e2b487b284ac1dfb33af06e42e483657c44677885822c83f90cb5e2e60b1c",
-    "notes":  "Sports : les chaînes Ligue 1+ de la liste sont retrouvées pour lancer le match."
+    "sha256":  "defc3b4a0835a120145ad9449185d0afbfc4afd74433f8566c400347f6598983",
+    "notes":  "Sports : toutes les copies de la chaîne qui diffuse un match sont proposées (4K, HEVC, HD…)."
 }
