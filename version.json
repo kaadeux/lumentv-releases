@@ -1,7 +1,7 @@
 {
-    "versionCode":  119,
-    "versionName":  "2.6.52-dev",
+    "versionCode":  120,
+    "versionName":  "2.6.53-dev",
     "apk":  "https://raw.githubusercontent.com/kaadeux/lumentv-releases/dev/LumenTV.apk",
-    "sha256":  "f1a0da9bfcfd9c8f4e8c77324cfd64de42ee96bb3ebf6a81cddd02f944d84fe6",
-    "notes":  "Nouvelles listes mieux comprises : version française même sous un autre titre, menu Version plus clair, plus de chaînes trouvées dans Sports."
+    "sha256":  "7f9fe41ed03742c6a23e7d531ecab61ba7b21bb91cba669cc6cfca1778f13ed1",
+    "notes":  "Guide TV des chaînes françaises complété automatiquement ; DAZN n\u0027est plus proposée à tort sur les matchs."
 }
