@@ -1,7 +1,7 @@
 {
-    "versionCode":  118,
-    "versionName":  "2.6.51-dev",
+    "versionCode":  119,
+    "versionName":  "2.6.52-dev",
     "apk":  "https://raw.githubusercontent.com/kaadeux/lumentv-releases/dev/LumenTV.apk",
-    "sha256":  "40ed314be43be276a7ed52d9b485a0b63178d366c73465233ed57d12897d5a2e",
-    "notes":  "Sports : toutes les copies de la chaîne qui diffuse un match sont proposées (4K, HEVC, HD…)."
+    "sha256":  "f1a0da9bfcfd9c8f4e8c77324cfd64de42ee96bb3ebf6a81cddd02f944d84fe6",
+    "notes":  "Nouvelles listes mieux comprises : version française même sous un autre titre, menu Version plus clair, plus de chaînes trouvées dans Sports."
 }
