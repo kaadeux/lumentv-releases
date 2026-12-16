@@ -1,7 +1,7 @@
 {
-    "versionCode":  122,
-    "versionName":  "2.6.55",
+    "versionCode":  123,
+    "versionName":  "2.6.56",
     "apk":  "https://raw.githubusercontent.com/kaadeux/lumentv-releases/main/LumenTV.apk",
-    "sha256":  "e36222d43da6c346c18c921f01722dedc0418c9928820955ee6a210d32b40bac",
-    "notes":  "Guide TV beaucoup plus rapide et sans plantage avec les grosses listes, rechargement accéléré, mémoire libérée au lancement d\u0027une vidéo"
+    "sha256":  "4c06de35eac9f9805f785cd731408fa2fa6a9e9ecebad75978fb7c73f20639a0",
+    "notes":  "Lumen TV utilise deux fois moins de mémoire : moins de fermetures sur les TV qui ont peu de mémoire"
 }
