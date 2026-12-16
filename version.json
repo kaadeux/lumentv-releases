@@ -1,7 +1,7 @@
 {
-    "versionCode":  121,
-    "versionName":  "2.6.54",
+    "versionCode":  122,
+    "versionName":  "2.6.55",
     "apk":  "https://raw.githubusercontent.com/kaadeux/lumentv-releases/main/LumenTV.apk",
-    "sha256":  "395d2e3b6e1df851a62353943dcb51d38c48969a90e4497eefce33ba2cbef09c",
-    "notes":  "Reprendre la lecture : une seule affiche par titre, même s\u0027il existe en plusieurs versions (français, 4K). Guide : logos noirs enfin lisibles. Sports : un message clair quand le calendrier des matchs est injoignable."
+    "sha256":  "e36222d43da6c346c18c921f01722dedc0418c9928820955ee6a210d32b40bac",
+    "notes":  "Guide TV beaucoup plus rapide et sans plantage avec les grosses listes, rechargement accéléré, mémoire libérée au lancement d\u0027une vidéo"
 }
