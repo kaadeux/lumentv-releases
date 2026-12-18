@@ -1,7 +1,7 @@
 {
-    "versionCode":  123,
-    "versionName":  "2.6.56-dev",
+    "versionCode":  124,
+    "versionName":  "2.6.57-dev",
     "apk":  "https://raw.githubusercontent.com/kaadeux/lumentv-releases/dev/LumenTV.apk",
-    "sha256":  "87abca2d2020048ae7813fab051024137e1d8f3793a305086b0dfbc1e1d942cc",
-    "notes":  "Lumen TV utilise deux fois moins de mémoire : moins de fermetures sur les TV qui ont peu de mémoire"
+    "sha256":  "045e4b346b589ca0a4635efb76287cbe5735bb15af54452453f6cab60dec2070",
+    "notes":  "Bouton « Passer l\u0027intro » seulement quand il est sûr, liste rechargée seulement à l\u0027ouverture, vrais nouveaux épisodes, vu/notes/reprise communs à toutes les versions, son des versions 4K lu"
 }
