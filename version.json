@@ -1,7 +1,7 @@
 {
-    "versionCode":  125,
-    "versionName":  "2.6.58",
+    "versionCode":  126,
+    "versionName":  "2.6.59",
     "apk":  "https://raw.githubusercontent.com/kaadeux/lumentv-releases/main/LumenTV.apk",
-    "sha256":  "c1ea683c6a5c2897e30dcad0cec108ed5c7fa56a186ab65de652f53148362488",
-    "notes":  "Chargement bien plus léger : l\u0027app utilise deux fois moins de mémoire, Films et Séries s\u0027ouvrent plus vite, moins de fermetures et de gels"
+    "sha256":  "0cabce7119f7329cd09366c87752d714a79c01e266d58331f1eefc0da60c7400",
+    "notes":  "Guide TV réservé aux chaînes françaises et bien plus rapide ; l\u0027app utilise deux fois moins de mémoire, Films et Séries s\u0027ouvrent plus vite, moins de fermetures et de gels"
 }
