@@ -1,7 +1,7 @@
 {
-    "versionCode":  124,
-    "versionName":  "2.6.57",
+    "versionCode":  125,
+    "versionName":  "2.6.58",
     "apk":  "https://raw.githubusercontent.com/kaadeux/lumentv-releases/main/LumenTV.apk",
-    "sha256":  "3f788f1252c1ee76f406831f304ffd4b662cc706c5820ffeb1244994310bc4dd",
-    "notes":  "Bouton « Passer l\u0027intro » seulement quand il est sûr, liste rechargée seulement à l\u0027ouverture, vrais nouveaux épisodes, vu/notes/reprise communs à toutes les versions, son des versions 4K lu"
+    "sha256":  "c1ea683c6a5c2897e30dcad0cec108ed5c7fa56a186ab65de652f53148362488",
+    "notes":  "Chargement bien plus léger : l\u0027app utilise deux fois moins de mémoire, Films et Séries s\u0027ouvrent plus vite, moins de fermetures et de gels"
 }
